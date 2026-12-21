@@ -1,0 +1,1862 @@
+{
+  "profile": "data-package",
+  "name": "chunavupdate-india-election-datasets-v1",
+  "title": "Chunav Update — Indian election results (open JSON datasets), release v1",
+  "description": "107 machine-readable JSON files of Indian election results (Lok Sabha, Vidhan Sabha, by-elections, panchayat and urban local bodies) for Uttarakhand, Madhya Pradesh, Himachal Pradesh, Uttar Pradesh, Punjab, Gujarat, Goa and Manipur, compiled by ChunavUpdate.com from official ECI/SEC public records.",
+  "version": "1.0.0",
+  "created": "2026-12-21",
+  "homepage": "https://chunavupdate.com/en/open-data/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "ChunavUpdate.com (B.S. Rawat)",
+      "role": "publisher"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Election Commission of India",
+      "path": "https://www.eci.gov.in/"
+    },
+    {
+      "title": "Chunav Update open data catalogue",
+      "path": "https://chunavupdate.com/en/open-data/"
+    }
+  ],
+  "keywords": [
+    "India",
+    "elections",
+    "election results",
+    "Lok Sabha",
+    "Vidhan Sabha",
+    "panchayat",
+    "Election Commission of India"
+  ],
+  "resources": [
+    {
+      "name": "bye-elections-old",
+      "path": "data/vidhan-sabha/bye-elections-old.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 104573,
+      "hash": "sha256:7caf0083f632f6e907a49e2d56e6919aaacdb893ae489ce5374a86c7530069ba",
+      "title": "By-election results (older)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/bye-elections-old.json"
+        }
+      ]
+    },
+    {
+      "name": "bye-elections",
+      "path": "data/vidhan-sabha/bye-elections.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 17446,
+      "hash": "sha256:4fd38f44f39347faa3eacc8c7774be6a8f54b6adb2dd4b1d0f27c451581d5e34",
+      "title": "By-election results",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/bye-elections.json"
+        }
+      ]
+    },
+    {
+      "name": "ga-ac-2012",
+      "path": "data/vidhan-sabha/ga-ac-2012.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 46382,
+      "hash": "sha256:1f3a6d47cfc81ed05782e1c40f785bb5ed1c10f6057290d5a6b6f4f7cf83a970",
+      "title": "Goa Vidhan Sabha election results, 2012 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ga-ac-2012.json"
+        }
+      ]
+    },
+    {
+      "name": "ga-ac-2017",
+      "path": "data/vidhan-sabha/ga-ac-2017.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 60090,
+      "hash": "sha256:3215dc79ec22fbba121887fba9e1ea50b195d2b84560bfc1da34fd180ee3ee90",
+      "title": "Goa Vidhan Sabha election results, 2017 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ga-ac-2017.json"
+        }
+      ]
+    },
+    {
+      "name": "ga-ac-2022",
+      "path": "data/vidhan-sabha/ga-ac-2022.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 70397,
+      "hash": "sha256:ee0c004a7a2c83d9a839245e6163e9c78646d8fd29557003b912ed9b8c76223f",
+      "title": "Goa Vidhan Sabha election results, 2022 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ga-ac-2022.json"
+        }
+      ]
+    },
+    {
+      "name": "ga-ac-dates",
+      "path": "data/vidhan-sabha/ga-ac-dates.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 4323,
+      "hash": "sha256:eb828bb3f7a435aada96121d2a84e5bc816c7202f4c8f593b87d02257dbd7585",
+      "title": "Goa Vidhan Sabha election dates/summary",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ga-ac-dates.json"
+        }
+      ]
+    },
+    {
+      "name": "ga-bye-elections",
+      "path": "data/vidhan-sabha/ga-bye-elections.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 6135,
+      "hash": "sha256:07e4dce272cab7a615969c8d9e79ae770d22fb023a24778759a49e23af16bbea",
+      "title": "Goa by-election results",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ga-bye-elections.json"
+        }
+      ]
+    },
+    {
+      "name": "ga-ls-2009",
+      "path": "data/lok-sabha/ga-ls-2009.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 2841,
+      "hash": "sha256:8d2130728a73e88a98ac6aa345b546ec18fb801dfb02cd5e698424e9ef1dc1d4",
+      "title": "Lok Sabha results, Goa constituencies, 2009",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ga-ls-2009.json"
+        }
+      ]
+    },
+    {
+      "name": "ga-ls-2014",
+      "path": "data/lok-sabha/ga-ls-2014.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 3122,
+      "hash": "sha256:c33dd3f136a3f3f61d6ca96bc8bae1ead23a7ef070f97113c7b3e7356407e816",
+      "title": "Lok Sabha results, Goa constituencies, 2014",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ga-ls-2014.json"
+        }
+      ]
+    },
+    {
+      "name": "ga-ls-2019",
+      "path": "data/lok-sabha/ga-ls-2019.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 2264,
+      "hash": "sha256:3b20ccc61090f850d70ac45736899a74d6eac46eb6ec685fd59dc48d16be298e",
+      "title": "Lok Sabha results, Goa constituencies, 2019",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ga-ls-2019.json"
+        }
+      ]
+    },
+    {
+      "name": "ga-ls-2024-ac-segments",
+      "path": "data/lok-sabha/ga-ls-2024-ac-segments.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 5746,
+      "hash": "sha256:709abbb4ce77751684b3dc4d4c146b2d64901e8b26efbb42c572ce2725a6d11f",
+      "title": "Lok Sabha results, Goa constituencies, 2024 (assembly-segment level)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ga-ls-2024-ac-segments.json"
+        }
+      ]
+    },
+    {
+      "name": "ga-ls-2024",
+      "path": "data/lok-sabha/ga-ls-2024.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 2818,
+      "hash": "sha256:fbaeb4f16c969be04285bbcb651a13a39ca13e2336c7497bd74d0cd6c4e5e4f8",
+      "title": "Lok Sabha results, Goa constituencies, 2024",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ga-ls-2024.json"
+        }
+      ]
+    },
+    {
+      "name": "gj-ac-2017",
+      "path": "data/vidhan-sabha/gj-ac-2017.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 414409,
+      "hash": "sha256:1396209f6908ea6ecabb54d406842e65701ad33680899835d94d1dcab72e4840",
+      "title": "Gujarat Vidhan Sabha election results, 2017 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/gj-ac-2017.json"
+        }
+      ]
+    },
+    {
+      "name": "gj-ac-2022",
+      "path": "data/vidhan-sabha/gj-ac-2022.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 378903,
+      "hash": "sha256:d3ca064ad202eda0ecc32d45ae207ee56de0103d2a8ce587edb186ffbbdc0c39",
+      "title": "Gujarat Vidhan Sabha election results, 2022 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/gj-ac-2022.json"
+        }
+      ]
+    },
+    {
+      "name": "gj-ac-dates",
+      "path": "data/vidhan-sabha/gj-ac-dates.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 13284,
+      "hash": "sha256:ac18bbc1d449d748561dd2d2e71be5703de66a4a4530fd82fd077116b4629068",
+      "title": "Gujarat Vidhan Sabha election dates/summary",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/gj-ac-dates.json"
+        }
+      ]
+    },
+    {
+      "name": "gj-bye-elections",
+      "path": "data/vidhan-sabha/gj-bye-elections.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 38615,
+      "hash": "sha256:43e272546ff82156c8b7840ba6bfc52052a814f4f6069df6f330d9f77948c560",
+      "title": "Gujarat by-election results",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/gj-bye-elections.json"
+        }
+      ]
+    },
+    {
+      "name": "gj-ls-2009",
+      "path": "data/lok-sabha/gj-ls-2009.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 55166,
+      "hash": "sha256:2202df5457f2a9e7b70ded5c9e6c2f42d77c87c96e313b49961690734bee7126",
+      "title": "Lok Sabha results, Gujarat constituencies, 2009",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/gj-ls-2009.json"
+        }
+      ]
+    },
+    {
+      "name": "gj-ls-2014",
+      "path": "data/lok-sabha/gj-ls-2014.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 54759,
+      "hash": "sha256:d6a7bd69740990e2ec44413be49867dbae9a9746da20aa3d2b718f92cb7b0111",
+      "title": "Lok Sabha results, Gujarat constituencies, 2014",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/gj-ls-2014.json"
+        }
+      ]
+    },
+    {
+      "name": "gj-ls-2019",
+      "path": "data/lok-sabha/gj-ls-2019.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 60934,
+      "hash": "sha256:7474beb35ea5b5b25518a48951c98bf1901eba160e319ae99602fa510e80d94f",
+      "title": "Lok Sabha results, Gujarat constituencies, 2019",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/gj-ls-2019.json"
+        }
+      ]
+    },
+    {
+      "name": "gj-ls-2024-ac-segments",
+      "path": "data/lok-sabha/gj-ls-2024-ac-segments.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 26416,
+      "hash": "sha256:95254ca4519390334bc37b97d216ac2c483dd3904136fc3af790e34cfe0d4d91",
+      "title": "Lok Sabha results, Gujarat constituencies, 2024 (assembly-segment level)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/gj-ls-2024-ac-segments.json"
+        }
+      ]
+    },
+    {
+      "name": "gj-ls-2024",
+      "path": "data/lok-sabha/gj-ls-2024.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 46138,
+      "hash": "sha256:21792ada022ea8a05ec6bd25d7bff27fdce4d457b32b614b32d9e48656f41b7f",
+      "title": "Lok Sabha results, Gujarat constituencies, 2024",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/gj-ls-2024.json"
+        }
+      ]
+    },
+    {
+      "name": "hp-ac-2012",
+      "path": "data/vidhan-sabha/hp-ac-2012.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 93582,
+      "hash": "sha256:7fdfcf9550a9c44c74e91239948f91a89ebf2bafc4e258304cb65b97221df1b0",
+      "title": "Himachal Pradesh Vidhan Sabha election results, 2012 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/hp-ac-2012.json"
+        }
+      ]
+    },
+    {
+      "name": "hp-ac-2017",
+      "path": "data/vidhan-sabha/hp-ac-2017.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 82238,
+      "hash": "sha256:2d21ae63746bd32963bf36d8cacdbadfe70fa497e25a5df64a8a33aa65e04765",
+      "title": "Himachal Pradesh Vidhan Sabha election results, 2017 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/hp-ac-2017.json"
+        }
+      ]
+    },
+    {
+      "name": "hp-ac-2022",
+      "path": "data/vidhan-sabha/hp-ac-2022.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 99567,
+      "hash": "sha256:e6e36e6215801e1a11052946f9eec87a8395cd8c1575be9c961e4aab233d2865",
+      "title": "Himachal Pradesh Vidhan Sabha election results, 2022 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/hp-ac-2022.json"
+        }
+      ]
+    },
+    {
+      "name": "hp-bye-elections",
+      "path": "data/vidhan-sabha/hp-bye-elections.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 20805,
+      "hash": "sha256:a936edf583f671943172e58dd442cec4fdccb0bd7c30c1d238e5874bb76c0bc0",
+      "title": "Himachal Pradesh by-election results",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/hp-bye-elections.json"
+        }
+      ]
+    },
+    {
+      "name": "hp-ls-2009",
+      "path": "data/lok-sabha/hp-ls-2009.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 4485,
+      "hash": "sha256:6f99ff1ca82d45cfd798feabe6f8bb6d19201dfa3825e5cab3ecaef5fc8de7a4",
+      "title": "Lok Sabha results, Himachal Pradesh constituencies, 2009",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/hp-ls-2009.json"
+        }
+      ]
+    },
+    {
+      "name": "hp-ls-2014",
+      "path": "data/lok-sabha/hp-ls-2014.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 6046,
+      "hash": "sha256:4eef7a180eb0ca7ceea49e85b9eff4c57f7b29f320ec5c51af1408b20b298efc",
+      "title": "Lok Sabha results, Himachal Pradesh constituencies, 2014",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/hp-ls-2014.json"
+        }
+      ]
+    },
+    {
+      "name": "hp-ls-2019",
+      "path": "data/lok-sabha/hp-ls-2019.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 7132,
+      "hash": "sha256:590cab332a67b4217ee2b144de8d6a377ef9531e887ee41c0dc07eeaee268741",
+      "title": "Lok Sabha results, Himachal Pradesh constituencies, 2019",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/hp-ls-2019.json"
+        }
+      ]
+    },
+    {
+      "name": "hp-ls-2024-ac-segments",
+      "path": "data/lok-sabha/hp-ls-2024-ac-segments.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 9667,
+      "hash": "sha256:385aead14a70dc2d717e2edd490cb3ca9838fbdbc6fe8ac593bb688a488651ca",
+      "title": "Lok Sabha results, Himachal Pradesh constituencies, 2024 (assembly-segment level)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/hp-ls-2024-ac-segments.json"
+        }
+      ]
+    },
+    {
+      "name": "hp-ls-2024",
+      "path": "data/lok-sabha/hp-ls-2024.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 6160,
+      "hash": "sha256:2412b62d6ff671741517e34a3921406346766fa3c4c8ddd8b95510933954e180",
+      "title": "Lok Sabha results, Himachal Pradesh constituencies, 2024",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/hp-ls-2024.json"
+        }
+      ]
+    },
+    {
+      "name": "hp-sec-pri-2026",
+      "path": "data/local-bodies/hp-sec-pri-2026.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 2879628,
+      "hash": "sha256:1d3135653ff7cd5745464b7090bf4e37be203e02574edc0303c5b43546ab6fee",
+      "title": "Himachal Pradesh panchayat representatives 2026-2031",
+      "description": "Original source: State Election Commission, Himachal Pradesh (DPMIS)",
+      "sources": [
+        {
+          "title": "State Election Commission, Himachal Pradesh (DPMIS)",
+          "path": "https://chunavupdate.com/data/open/hp-sec-pri-2026.json"
+        }
+      ]
+    },
+    {
+      "name": "hp-sec-ulb-2026",
+      "path": "data/local-bodies/hp-sec-ulb-2026.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 54312,
+      "hash": "sha256:76a39149db420c05bf4eca0d02560397f4f69622a12cb1e2e6617d40490a5e6b",
+      "title": "Himachal Pradesh urban local body councillors (current term), 2026",
+      "description": "Original source: State Election Commission, Himachal Pradesh (DPMIS)",
+      "sources": [
+        {
+          "title": "State Election Commission, Himachal Pradesh (DPMIS)",
+          "path": "https://chunavupdate.com/data/open/hp-sec-ulb-2026.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-ls-2009",
+      "path": "data/lok-sabha/ls-ls-2009.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 72345,
+      "hash": "sha256:ed9d37bb0cb9f520d00b30dd8ebd4387a2dced781f89938f56babdcd0507833b",
+      "title": "Lok Sabha results, Uttarakhand and Madhya Pradesh constituencies, 2009",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-ls-2009.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-ls-2014",
+      "path": "data/lok-sabha/ls-ls-2014.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 69907,
+      "hash": "sha256:2d9d5ab374838c6ddc9c5092edb160bac5ff835a0f603f16b6499a9eb7db3bbf",
+      "title": "Lok Sabha results, Uttarakhand and Madhya Pradesh constituencies, 2014",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-ls-2014.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-ls-2019",
+      "path": "data/lok-sabha/ls-ls-2019.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 76439,
+      "hash": "sha256:981678349ee3b3a67a0c1603e200966fb571569063ea3f4c273c26e5f28238dc",
+      "title": "Lok Sabha results, Uttarakhand and Madhya Pradesh constituencies, 2019",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-ls-2019.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-ls-2024",
+      "path": "data/lok-sabha/ls-ls-2024.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 67727,
+      "hash": "sha256:49ef402f359da50f81310c804afb2b3a25ab50ee33ec0205b2e92b04f9ddf95e",
+      "title": "Lok Sabha results, Uttarakhand and Madhya Pradesh constituencies, 2024",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-ls-2024.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-old-1957",
+      "path": "data/lok-sabha/ls-old-1957.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 15597,
+      "hash": "sha256:92ef6040a31f9996417fdb34ad7a63af9e2c64d7f4107ef8eaf350c218ed3c24",
+      "title": "Lok Sabha results, older elections (Uttarakhand and Madhya Pradesh constituencies), 1957",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-old-1957.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-old-1962",
+      "path": "data/lok-sabha/ls-old-1962.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 20064,
+      "hash": "sha256:53bd9e46fa8f78aba2adaefa7e6e1124afcb1ca9ef954fd11f0440e1b4dd58b7",
+      "title": "Lok Sabha results, older elections (Uttarakhand and Madhya Pradesh constituencies), 1962",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-old-1962.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-old-1967",
+      "path": "data/lok-sabha/ls-old-1967.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 20705,
+      "hash": "sha256:58e7af4b6ebe62bbe703ed4eb3562e3e0020e2872759bb2c669dcb6714d3adc5",
+      "title": "Lok Sabha results, older elections (Uttarakhand and Madhya Pradesh constituencies), 1967",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-old-1967.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-old-1971",
+      "path": "data/lok-sabha/ls-old-1971.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 23037,
+      "hash": "sha256:8181242d37d5e7931cfa54cf9aac88dba58988a94f9b686b81ec55192b6530b4",
+      "title": "Lok Sabha results, older elections (Uttarakhand and Madhya Pradesh constituencies), 1971",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-old-1971.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-old-1977",
+      "path": "data/lok-sabha/ls-old-1977.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 25362,
+      "hash": "sha256:e33447b7918c9fcb0cf5b4c3dd37bbda6f0c16e2a9783059a87d7955a855e659",
+      "title": "Lok Sabha results, older elections (Uttarakhand and Madhya Pradesh constituencies), 1977",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-old-1977.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-old-1980",
+      "path": "data/lok-sabha/ls-old-1980.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 24450,
+      "hash": "sha256:2d5110ab6c9e580ce0b17a322406d8eff5cfbce776be39b99ff296b16c99573d",
+      "title": "Lok Sabha results, older elections (Uttarakhand and Madhya Pradesh constituencies), 1980",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-old-1980.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-old-1984",
+      "path": "data/lok-sabha/ls-old-1984.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 24061,
+      "hash": "sha256:bf4d7548fb4fe5609683b6dc9f58ce7fc7d991471f5b4308857875fa297024a9",
+      "title": "Lok Sabha results, older elections (Uttarakhand and Madhya Pradesh constituencies), 1984",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-old-1984.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-old-1989",
+      "path": "data/lok-sabha/ls-old-1989.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 26124,
+      "hash": "sha256:a06fcfad3b716350efffb0ea3ad667e6bc6b2624dd99633dde19132aac535f9d",
+      "title": "Lok Sabha results, older elections (Uttarakhand and Madhya Pradesh constituencies), 1989",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-old-1989.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-old-1991",
+      "path": "data/lok-sabha/ls-old-1991.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 28493,
+      "hash": "sha256:5b13a0d734582158fdac0e891185a4eae4facaf29880de4096d5ecea2822fb51",
+      "title": "Lok Sabha results, older elections (Uttarakhand and Madhya Pradesh constituencies), 1991",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-old-1991.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-old-1996",
+      "path": "data/lok-sabha/ls-old-1996.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 32349,
+      "hash": "sha256:1005f4732a7b3554f93663aa9fc3ef3ee20a782aea02a0e585f6bc08bf322196",
+      "title": "Lok Sabha results, older elections (Uttarakhand and Madhya Pradesh constituencies), 1996",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-old-1996.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-old-1998",
+      "path": "data/lok-sabha/ls-old-1998.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 80678,
+      "hash": "sha256:6b4912308ca7db053a9b3bfa6549adbe12e7ce4195fa77a97fed41c34a4c38b2",
+      "title": "Lok Sabha results, older elections (Uttarakhand and Madhya Pradesh constituencies), 1998",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-old-1998.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-old-1999",
+      "path": "data/lok-sabha/ls-old-1999.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 74477,
+      "hash": "sha256:1820f3b52df7511bab1397d9a4294c88dc1166d7d4b07db53ed1c95a9360ab23",
+      "title": "Lok Sabha results, older elections (Uttarakhand and Madhya Pradesh constituencies), 1999",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-old-1999.json"
+        }
+      ]
+    },
+    {
+      "name": "ls-old-2004",
+      "path": "data/lok-sabha/ls-old-2004.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 62639,
+      "hash": "sha256:191dbb10c3c66b865bb50e47fdbfda7d7b9390a62ad391c8a55a1b28624e16bc",
+      "title": "Lok Sabha results, older elections (Uttarakhand and Madhya Pradesh constituencies), 2004",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/ls-old-2004.json"
+        }
+      ]
+    },
+    {
+      "name": "mn-ac-2012",
+      "path": "data/vidhan-sabha/mn-ac-2012.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 61303,
+      "hash": "sha256:df6e302a799c48529be9b96825de866ce29c9f348c1f324084982fc83a10d1f6",
+      "title": "Manipur Vidhan Sabha election results, 2012 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mn-ac-2012.json"
+        }
+      ]
+    },
+    {
+      "name": "mn-ac-2017",
+      "path": "data/vidhan-sabha/mn-ac-2017.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 69559,
+      "hash": "sha256:afb199a8f53fd34a20f624850c5aa728fca548d3526c1f8ef6c1c417b30821f5",
+      "title": "Manipur Vidhan Sabha election results, 2017 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mn-ac-2017.json"
+        }
+      ]
+    },
+    {
+      "name": "mn-ac-2022",
+      "path": "data/vidhan-sabha/mn-ac-2022.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 70231,
+      "hash": "sha256:97bf0f790eed6d3f8c1ebae0a636308a04724b72ef338c4294cea8ffc8b5e2f0",
+      "title": "Manipur Vidhan Sabha election results, 2022 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mn-ac-2022.json"
+        }
+      ]
+    },
+    {
+      "name": "mn-ac-dates",
+      "path": "data/vidhan-sabha/mn-ac-dates.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 6483,
+      "hash": "sha256:762059119c3ff74ef7c5a9909db161ce0e3e46908e16018290a5a4ee89b1ea8d",
+      "title": "Manipur Vidhan Sabha election dates/summary",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mn-ac-dates.json"
+        }
+      ]
+    },
+    {
+      "name": "mn-bye-elections",
+      "path": "data/vidhan-sabha/mn-bye-elections.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 4577,
+      "hash": "sha256:00daef1c5a2846d994163f4a895623093576ef9bf6f4dd3bdb534995b139a2c4",
+      "title": "Manipur by-election results",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mn-bye-elections.json"
+        }
+      ]
+    },
+    {
+      "name": "mn-ls-2009",
+      "path": "data/lok-sabha/mn-ls-2009.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 2391,
+      "hash": "sha256:08aee5079ced4fd0b24e784a866f369d0845f9a4415a0c2c32fedb787ee272a0",
+      "title": "Lok Sabha results, Manipur constituencies, 2009",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mn-ls-2009.json"
+        }
+      ]
+    },
+    {
+      "name": "mn-ls-2014",
+      "path": "data/lok-sabha/mn-ls-2014.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 2973,
+      "hash": "sha256:86c57e3fb9b719729a4eacd93de593284540e5b395db4ee339d2e1876de52148",
+      "title": "Lok Sabha results, Manipur constituencies, 2014",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mn-ls-2014.json"
+        }
+      ]
+    },
+    {
+      "name": "mn-ls-2019",
+      "path": "data/lok-sabha/mn-ls-2019.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 3217,
+      "hash": "sha256:592ac75bc27c467bfba6735fb2c8e5b3d6f0dce33945b4832137f864b068fd33",
+      "title": "Lok Sabha results, Manipur constituencies, 2019",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mn-ls-2019.json"
+        }
+      ]
+    },
+    {
+      "name": "mn-ls-2024-ac-segments",
+      "path": "data/lok-sabha/mn-ls-2024-ac-segments.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 9084,
+      "hash": "sha256:c45d526b2fb44c3030b83153df0f8ebe0d79d742d528ded6b83fc94d805001c4",
+      "title": "Lok Sabha results, Manipur constituencies, 2024 (assembly-segment level)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mn-ls-2024-ac-segments.json"
+        }
+      ]
+    },
+    {
+      "name": "mn-ls-2024",
+      "path": "data/lok-sabha/mn-ls-2024.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 2009,
+      "hash": "sha256:a783d1fc69b8bc9646593f5c329a018ed80b0ea1cca539e5f46ead90ff6b1ea0",
+      "title": "Lok Sabha results, Manipur constituencies, 2024",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mn-ls-2024.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-1951",
+      "path": "data/vidhan-sabha/mp-ac-1951.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 210583,
+      "hash": "sha256:4ee30d0713bb0685deb54651a977444bfccaefa3edd286a9e4aa821c4c4ea4ed",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 1951 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-1951.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-1957",
+      "path": "data/vidhan-sabha/mp-ac-1957.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 203853,
+      "hash": "sha256:482de35c57c94315b84f76db899e2fedb2953d7155c2d1995ddb6466f7a2f2d5",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 1957 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-1957.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-1962",
+      "path": "data/vidhan-sabha/mp-ac-1962.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 251256,
+      "hash": "sha256:f3f0179a46d3564e88262f794abe3c03ea17aa9204c199d61c049b8e267dd859",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 1962 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-1962.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-1967",
+      "path": "data/vidhan-sabha/mp-ac-1967.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 274731,
+      "hash": "sha256:2edfbac2d25f9a6747e99a6863f345c70c9e3327dd67ab124531efef518e7b43",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 1967 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-1967.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-1972",
+      "path": "data/vidhan-sabha/mp-ac-1972.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 266508,
+      "hash": "sha256:7e29057273a1fb0b310284a43fed52648fcb1ce528648ad7a6921904730efde8",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 1972 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-1972.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-1977",
+      "path": "data/vidhan-sabha/mp-ac-1977.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 346961,
+      "hash": "sha256:339658763ce17799ce0974614d1855a6529da43d415fe1465e02c0fa9051acfa",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 1977 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-1977.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-1980",
+      "path": "data/vidhan-sabha/mp-ac-1980.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 349648,
+      "hash": "sha256:cc9fa3a071051f6e709231f14b9401c0687c11fdcd938caca62113efdf5cff9c",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 1980 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-1980.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-1985",
+      "path": "data/vidhan-sabha/mp-ac-1985.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 400674,
+      "hash": "sha256:660ebe6296401cebba0b200cc20d8635ca6961c360659953b93912da40cdcaaf",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 1985 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-1985.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-1990",
+      "path": "data/vidhan-sabha/mp-ac-1990.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 623667,
+      "hash": "sha256:fb7f41d641d8b11f9e3ba52d45bab6fe17d4c166f6dc03a036f72d4fac13a287",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 1990 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-1990.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-1993",
+      "path": "data/vidhan-sabha/mp-ac-1993.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 560579,
+      "hash": "sha256:a0138bd7e8ab0bd85d77de7f0fbe6df7e212204e30942d8ba811c66410e42eb4",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 1993 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-1993.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-1998",
+      "path": "data/vidhan-sabha/mp-ac-1998.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 413956,
+      "hash": "sha256:1af2482905ecbc3d5c9cb6ab6f11e8f049a368f6573b7c5d585f95a87cace303",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 1998 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-1998.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-2003",
+      "path": "data/vidhan-sabha/mp-ac-2003.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 349332,
+      "hash": "sha256:a803e5d6f6c7e726635fba32c236765cfaea70a7514aa94f504112bce9c34a94",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 2003 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-2003.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-2008",
+      "path": "data/vidhan-sabha/mp-ac-2008.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 706263,
+      "hash": "sha256:f5d15eee2a810e1ce4e4e800eb55c238bb5ec73a951142ea2a7412f2613b914b",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 2008 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-2008.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-2013",
+      "path": "data/vidhan-sabha/mp-ac-2013.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 643200,
+      "hash": "sha256:f659cf32e51a7e220a075447ccd79d7ac4bb4e26b5e9659c2a4af2ea1cc2287b",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 2013 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-2013.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-2018",
+      "path": "data/vidhan-sabha/mp-ac-2018.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 499317,
+      "hash": "sha256:10c78fd29d271d716a7b89c4a8688c908efc23004330a540f9584ed9a2857d45",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 2018 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-2018.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-ac-2023",
+      "path": "data/vidhan-sabha/mp-ac-2023.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 458575,
+      "hash": "sha256:7371c8f23b505aecf4bee61abed585abe508edb9dddff37b24ab896926b83684",
+      "title": "Madhya Pradesh Vidhan Sabha election results, 2023 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/mp-ac-2023.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-lb-mayors-2022",
+      "path": "data/local-bodies/mp-lb-mayors-2022.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 5878,
+      "hash": "sha256:fbde7b1b8d38445598e9a728677ed76531f30043051097b6ddc57c5d56ff102f",
+      "title": "Madhya Pradesh urban body results 2022: mayors/chairpersons",
+      "description": "Original source: Madhya Pradesh State Election Commission and published newspaper lists (named per file)",
+      "sources": [
+        {
+          "title": "Madhya Pradesh State Election Commission and published newspaper lists (named per file)",
+          "path": "https://chunavupdate.com/data/open/mp-lb-mayors-2022.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-lb-p1-wards-2022",
+      "path": "data/local-bodies/mp-lb-p1-wards-2022.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 31840,
+      "hash": "sha256:611b3b2d2bbb25f911c1a50236d28f6018125d3de53d7b986e3508a94e2744b3",
+      "title": "Madhya Pradesh urban body results 2022: phase-1 wards",
+      "description": "Original source: Madhya Pradesh State Election Commission and published newspaper lists (named per file)",
+      "sources": [
+        {
+          "title": "Madhya Pradesh State Election Commission and published newspaper lists (named per file)",
+          "path": "https://chunavupdate.com/data/open/mp-lb-p1-wards-2022.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-lb-parshad-2022",
+      "path": "data/local-bodies/mp-lb-parshad-2022.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 1599249,
+      "hash": "sha256:b2c256b30bc0d8e62a35358443706699c04cc1d5ee0e199ac7ddfd3acd3255f6",
+      "title": "Madhya Pradesh urban body results 2022: councillors (parshad)",
+      "description": "Original source: Madhya Pradesh State Election Commission and published newspaper lists (named per file)",
+      "sources": [
+        {
+          "title": "Madhya Pradesh State Election Commission and published newspaper lists (named per file)",
+          "path": "https://chunavupdate.com/data/open/mp-lb-parshad-2022.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-lb-phase1-party-tally",
+      "path": "data/local-bodies/mp-lb-phase1-party-tally.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 11755,
+      "hash": "sha256:4b859bbb30eb26e6748efbbd8ba7c67c5d092d798f4b0b7d884cdea5c22a35dd",
+      "title": "Madhya Pradesh urban body results 2022: phase-1 party tally",
+      "description": "Original source: Madhya Pradesh State Election Commission and published newspaper lists (named per file)",
+      "sources": [
+        {
+          "title": "Madhya Pradesh State Election Commission and published newspaper lists (named per file)",
+          "path": "https://chunavupdate.com/data/open/mp-lb-phase1-party-tally.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-lb-sec-report-2022",
+      "path": "data/local-bodies/mp-lb-sec-report-2022.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 6143,
+      "hash": "sha256:a1942355500342ce92123863c52187c3533fd19347d9500a33d0d9cc7e167a8e",
+      "title": "Madhya Pradesh urban body elections 2022: SEC report tables",
+      "description": "Original source: Madhya Pradesh State Election Commission and published newspaper lists (named per file)",
+      "sources": [
+        {
+          "title": "Madhya Pradesh State Election Commission and published newspaper lists (named per file)",
+          "path": "https://chunavupdate.com/data/open/mp-lb-sec-report-2022.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-lb-zp-members-2022",
+      "path": "data/local-bodies/mp-lb-zp-members-2022.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 107214,
+      "hash": "sha256:0ed5869b9e92fda1a1023b67eb0ef265e1297c728247f96c84279016426b14ec",
+      "title": "Madhya Pradesh 2022 local elections: zila/janpad panchayat members list",
+      "description": "Original source: Madhya Pradesh State Election Commission and published newspaper lists (named per file)",
+      "sources": [
+        {
+          "title": "Madhya Pradesh State Election Commission and published newspaper lists (named per file)",
+          "path": "https://chunavupdate.com/data/open/mp-lb-zp-members-2022.json"
+        }
+      ]
+    },
+    {
+      "name": "mp-panchayat-ek-nazar",
+      "path": "data/local-bodies/mp-panchayat-ek-nazar.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 5981,
+      "hash": "sha256:ac37758c645a21ad87387eacf2d51ee85113211040615e3caeec99218796fd38",
+      "title": "Madhya Pradesh panchayat elections at a glance",
+      "description": "Original source: Madhya Pradesh State Election Commission",
+      "sources": [
+        {
+          "title": "Madhya Pradesh State Election Commission",
+          "path": "https://chunavupdate.com/data/open/mp-panchayat-ek-nazar.json"
+        }
+      ]
+    },
+    {
+      "name": "pb-ac-2012",
+      "path": "data/vidhan-sabha/pb-ac-2012.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 214692,
+      "hash": "sha256:b8a57a3cf259c8cc8469a1e9bb5484a44c4b9cc4cccb53a006ce14ba9f5a8943",
+      "title": "Punjab Vidhan Sabha election results, 2012 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/pb-ac-2012.json"
+        }
+      ]
+    },
+    {
+      "name": "pb-ac-2017",
+      "path": "data/vidhan-sabha/pb-ac-2017.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 247744,
+      "hash": "sha256:290a6080db1f90e43074362adfae787558feb99fa9aaa60cc10c218783ee3124",
+      "title": "Punjab Vidhan Sabha election results, 2017 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/pb-ac-2017.json"
+        }
+      ]
+    },
+    {
+      "name": "pb-ac-2022",
+      "path": "data/vidhan-sabha/pb-ac-2022.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 281817,
+      "hash": "sha256:f3486bba78d14b1147be5664ef6497a8bb670b5bff713b7e5525f18d4b6c339a",
+      "title": "Punjab Vidhan Sabha election results, 2022 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/pb-ac-2022.json"
+        }
+      ]
+    },
+    {
+      "name": "pb-ac-dates",
+      "path": "data/vidhan-sabha/pb-ac-dates.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 12693,
+      "hash": "sha256:95f17f644dcb8aaf9f3a938b30d08219d501e78b7062e59cc382a0f9e26fc01c",
+      "title": "Punjab Vidhan Sabha election dates/summary",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/pb-ac-dates.json"
+        }
+      ]
+    },
+    {
+      "name": "pb-bye-elections",
+      "path": "data/vidhan-sabha/pb-bye-elections.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 36200,
+      "hash": "sha256:593f827f450c445f5e6d076fc7a3d96aa489c94a544ded472089864c9de24b93",
+      "title": "Punjab by-election results",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/pb-bye-elections.json"
+        }
+      ]
+    },
+    {
+      "name": "pb-ls-2009",
+      "path": "data/lok-sabha/pb-ls-2009.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 30308,
+      "hash": "sha256:dcc3af66cf09fe8cdcdd76b0744ac544a81776e37faecf21eeff23489929b411",
+      "title": "Lok Sabha results, Punjab constituencies, 2009",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/pb-ls-2009.json"
+        }
+      ]
+    },
+    {
+      "name": "pb-ls-2014",
+      "path": "data/lok-sabha/pb-ls-2014.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 37061,
+      "hash": "sha256:08422f431b7af38aa82fd3c2babc504beb78cf4e93c303487c5ccfa40868c68f",
+      "title": "Lok Sabha results, Punjab constituencies, 2014",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/pb-ls-2014.json"
+        }
+      ]
+    },
+    {
+      "name": "pb-ls-2019",
+      "path": "data/lok-sabha/pb-ls-2019.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 41227,
+      "hash": "sha256:6ed1483d7e96a1c29ab217298490cca923d62213ca104f881ad46b728a37c775",
+      "title": "Lok Sabha results, Punjab constituencies, 2019",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/pb-ls-2019.json"
+        }
+      ]
+    },
+    {
+      "name": "pb-ls-2024-ac-segments",
+      "path": "data/lok-sabha/pb-ls-2024-ac-segments.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 17159,
+      "hash": "sha256:e1b890762044ca87f7f248549a73f292ac3a0c6e92bda68da522576b4dba7f7d",
+      "title": "Lok Sabha results, Punjab constituencies, 2024 (assembly-segment level)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/pb-ls-2024-ac-segments.json"
+        }
+      ]
+    },
+    {
+      "name": "pb-ls-2024",
+      "path": "data/lok-sabha/pb-ls-2024.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 48222,
+      "hash": "sha256:87a4387f254f0c74abacfb53d20b3aa0f66e821074d13115767549e38b9f4be5",
+      "title": "Lok Sabha results, Punjab constituencies, 2024",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/pb-ls-2024.json"
+        }
+      ]
+    },
+    {
+      "name": "uk-ac-2002",
+      "path": "data/vidhan-sabha/uk-ac-2002.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 140416,
+      "hash": "sha256:7127062eb8aaee74dd4f1ba3208827c215b5b4d39ce219193f3d5a3ef4860bca",
+      "title": "Uttarakhand Vidhan Sabha election results, 2002 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/uk-ac-2002.json"
+        }
+      ]
+    },
+    {
+      "name": "uk-ac-2007",
+      "path": "data/vidhan-sabha/uk-ac-2007.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 165913,
+      "hash": "sha256:e17c85be81b4ae50aa4f8adc64916d411d74e2b45ff76366feb7d5882f72ec31",
+      "title": "Uttarakhand Vidhan Sabha election results, 2007 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/uk-ac-2007.json"
+        }
+      ]
+    },
+    {
+      "name": "uk-panchayat-2025",
+      "path": "data/local-bodies/uk-panchayat-2025.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 2511397,
+      "hash": "sha256:99fd806b3dfd3f7a37468c3405befafef6f903b486c3fae4b42145fe373353e5",
+      "title": "Uttarakhand panchayat election results, 2025",
+      "description": "Original source: Uttarakhand State Election Commission",
+      "sources": [
+        {
+          "title": "Uttarakhand State Election Commission",
+          "path": "https://chunavupdate.com/data/open/uk-panchayat-2025.json"
+        }
+      ]
+    },
+    {
+      "name": "uk-ulb-2025",
+      "path": "data/local-bodies/uk-ulb-2025.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 470418,
+      "hash": "sha256:60ffacfb378404d25088b21d0c293a3de0778d98a933348bb4aa02f54f6c969d",
+      "title": "Uttarakhand urban local body election results, 2025",
+      "description": "Original source: Uttarakhand State Election Commission",
+      "sources": [
+        {
+          "title": "Uttarakhand State Election Commission",
+          "path": "https://chunavupdate.com/data/open/uk-ulb-2025.json"
+        }
+      ]
+    },
+    {
+      "name": "uk-ulb-reps-2025",
+      "path": "data/local-bodies/uk-ulb-reps-2025.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 397426,
+      "hash": "sha256:95d198f7c3df193e3a25cffc3a8169b111a580628065f7d377b519713eb11289",
+      "title": "Uttarakhand urban local body elected representatives, 2025",
+      "description": "Original source: Uttarakhand State Election Commission",
+      "sources": [
+        {
+          "title": "Uttarakhand State Election Commission",
+          "path": "https://chunavupdate.com/data/open/uk-ulb-reps-2025.json"
+        }
+      ]
+    },
+    {
+      "name": "up-ac-2012",
+      "path": "data/vidhan-sabha/up-ac-2012.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 1298528,
+      "hash": "sha256:bd38f7f628038f4e4dffc81941d50dc30f55be2faebcb88fc9f64b1f5d02dff5",
+      "title": "Uttar Pradesh Vidhan Sabha election results, 2012 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/up-ac-2012.json"
+        }
+      ]
+    },
+    {
+      "name": "up-ac-2017",
+      "path": "data/vidhan-sabha/up-ac-2017.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 1013146,
+      "hash": "sha256:54d678aec9f57eb9f2d3301299fdd34d54b8d735cbc6444ddc032720e8a91f1a",
+      "title": "Uttar Pradesh Vidhan Sabha election results, 2017 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/up-ac-2017.json"
+        }
+      ]
+    },
+    {
+      "name": "up-ac-2022",
+      "path": "data/vidhan-sabha/up-ac-2022.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 952385,
+      "hash": "sha256:b7c87b03cd24567464f5b08134853b238c0527797e29d7a1ad3beded84ebfffd",
+      "title": "Uttar Pradesh Vidhan Sabha election results, 2022 (constituency-wise)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/up-ac-2022.json"
+        }
+      ]
+    },
+    {
+      "name": "up-ac-dates",
+      "path": "data/vidhan-sabha/up-ac-dates.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 44032,
+      "hash": "sha256:7cc9e3b149041012e1a1a771d6c174fd1b2f4efdb470cafada578fb7fb0ee738",
+      "title": "Uttar Pradesh Vidhan Sabha election dates/summary",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/up-ac-dates.json"
+        }
+      ]
+    },
+    {
+      "name": "up-bye-elections",
+      "path": "data/vidhan-sabha/up-bye-elections.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 102975,
+      "hash": "sha256:3199820d8d269164b6c76bc2f82d720888521b4fc4c70d50aa2ff66b4d4a5d87",
+      "title": "Uttar Pradesh by-election results",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/up-bye-elections.json"
+        }
+      ]
+    },
+    {
+      "name": "up-ls-2009",
+      "path": "data/lok-sabha/up-ls-2009.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 190259,
+      "hash": "sha256:c774dab1ba1f23828d8c0136ddae4f56c2e8a945f2c949e584d6fdf317a47083",
+      "title": "Lok Sabha results, Uttar Pradesh constituencies, 2009",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/up-ls-2009.json"
+        }
+      ]
+    },
+    {
+      "name": "up-ls-2014",
+      "path": "data/lok-sabha/up-ls-2014.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 191230,
+      "hash": "sha256:358fc60e310879154135a24624f5b277dc81d263df0e790109b6ec8f6425c903",
+      "title": "Lok Sabha results, Uttar Pradesh constituencies, 2014",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/up-ls-2014.json"
+        }
+      ]
+    },
+    {
+      "name": "up-ls-2019",
+      "path": "data/lok-sabha/up-ls-2019.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 153389,
+      "hash": "sha256:86f523cfbae6a5af34ba91c4653bbf85899603beea57b40bf220f7bc32d8cd6e",
+      "title": "Lok Sabha results, Uttar Pradesh constituencies, 2019",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/up-ls-2019.json"
+        }
+      ]
+    },
+    {
+      "name": "up-ls-2024-ac-segments",
+      "path": "data/lok-sabha/up-ls-2024-ac-segments.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 58081,
+      "hash": "sha256:88d31dd749ad76a18577c68e500aa7327234168126ef398eaad6b9f01c69a0af",
+      "title": "Lok Sabha results, Uttar Pradesh constituencies, 2024 (assembly-segment level)",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/up-ls-2024-ac-segments.json"
+        }
+      ]
+    },
+    {
+      "name": "up-ls-2024",
+      "path": "data/lok-sabha/up-ls-2024.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 137424,
+      "hash": "sha256:4bdbdaffb6151feacbb6a875460acd81a1c8c4743b84c44424024c4ed88db7fb",
+      "title": "Lok Sabha results, Uttar Pradesh constituencies, 2024",
+      "description": "Original source: Election Commission of India",
+      "sources": [
+        {
+          "title": "Election Commission of India",
+          "path": "https://chunavupdate.com/data/open/up-ls-2024.json"
+        }
+      ]
+    }
+  ]
+}
