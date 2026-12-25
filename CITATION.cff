@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "India Election Results Open Data (ECI & SEC Official Records, 1951–2026)"
+message: "If you use these datasets in journalism, research, or software, please cite this dataset as below."
+type: dataset
+authors:
+  - family-names: "Rawat"
+    given-names: "Balwant Singh"
+    alias: "B.S. Rawat"
+    affiliation: "ChunavUpdate.com"
+doi: "10.5281/zenodo.25494139"
+url: "https://chunavupdate.com/en/open-data/"
+repository-code: "https://github.com/chunavupdate/india-election-results-open-data"
+license: "CC-BY-4.0"
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - "Indian elections"
+  - "Election Commission of India"
+  - "State Election Commission"
+  - "Lok Sabha"
+  - "Vidhan Sabha"
+  - "Gram Panchayat"
+  - "open data"
+  - "JSON"
+  - "CSV"
